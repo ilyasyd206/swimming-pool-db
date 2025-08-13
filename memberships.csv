@@ -1,0 +1,4 @@
+MembershipID,MembershipType,Price,DurationMonths,Benefits
+1,Premium,39.99,3,Access to all pools, Free towels
+2,Standart,9.99,3,Access to common pools
+3,Standart+,17.99,6,Access to common pools,Free towels

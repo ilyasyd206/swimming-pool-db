@@ -1,0 +1,4 @@
+CustomerID,Name,Email,Age,MembershipID
+1,Illia Sydorchuk,newemail@example.com,19,2
+2,Peter Parker,parker@example.com,30,2
+3,Geralt from Rivia,witcher@example.com,60,1
